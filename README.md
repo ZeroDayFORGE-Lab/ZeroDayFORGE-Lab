@@ -43,9 +43,9 @@ My work focuses on understanding application and system behavior, identifying se
   <a href="https://bugcrowd.com/h/ZeroDayForge">
     <img src="https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white" alt="Bugcrowd"/>
   </a>
-  <a href="https://yeswehack.com/hunters/profile/inferno10x1">
+  <!-- <a href="https://yeswehack.com/hunters/profile/inferno10x1">
     <img src="https://img.shields.io/badge/YesWeHack-FFB400?style=for-the-badge&logoColor=black" alt="YesWeHack"/>
-  </a>
+  </a> -->
 </p>
 
 ## Research Principles
