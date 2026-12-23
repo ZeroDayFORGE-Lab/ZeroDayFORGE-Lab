@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Security Researcher • Bug Bounty Hunter • Open Source Developer</b><br>
-  <sub>Exploring systems and researching security vulnerabilities.</sub>
+  <sub>Exploring systems and researching security vulnerabilities</sub>
 </p>
 
 <p align="center">
