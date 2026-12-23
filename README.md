@@ -1,4 +1,3 @@
-
 <h1 align="center">Kaushik Kumar</h1>
 
 <p align="center">
@@ -43,6 +42,6 @@
 ## About
 I am a cybersecurity enthusiast focused on understanding how systems operate internally, how software behaves at runtime, and how security vulnerabilities emerge.
 
-I learn through practical labs, CTFs, research projects, documentation, writeups, and hands-on experimentation.
+I learn through practical labs, CTFs, research projects, documentation, write ups, and hands-on experimentation.
 
 > Build. Break. Understand. Improve. Repeat.
