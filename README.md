@@ -44,4 +44,5 @@ I am a cybersecurity enthusiast focused on understanding how systems operate int
 
 I learn through practical labs, CTFs, research projects, documentation, write ups, and hands-on experimentation.
 
-> Build. Break. Understand. Improve. Repeat.
+
+
