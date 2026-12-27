@@ -1,6 +1,6 @@
 # Kaushik Kumar
 
-**Security Researcher | Bug Bounty Hunter | Open Source Developer**
+**Security Researcher | Open Source Developer**
 
 I explore how systems work, analyze software behavior, and investigate security vulnerabilities through responsible research and hands-on experimentation.
 
