@@ -17,9 +17,6 @@ I explore how systems work, analyze software behavior, and investigate security 
   <a href="https://x.com/ZeroDayForge">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
-  <a href="https://youtube.com/@ZeroDayForge-x3b">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
 </p>
 
 ## About Me
